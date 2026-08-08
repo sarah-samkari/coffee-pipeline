@@ -1,0 +1,15 @@
+﻿# virtual environments
+.venv/
+.venv-1/
+
+# python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# generated outputs - but keep the report, it is the point of the project
+out/*
+!out/data_quality_report.md
+
+# editor settings
+.vscode/
